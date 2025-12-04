@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppForPractice", "ConsoleAppForPractice\ConsoleAppForPractice.csproj", "{F907A9CB-FC08-4B28-BF2B-81D2F0B788FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DSASolvedProblems", "DSASolvedProblems\DSASolvedProblems.csproj", "{FDA46F5F-28D1-40C1-9A54-36702AB9746E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F907A9CB-FC08-4B28-BF2B-81D2F0B788FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F907A9CB-FC08-4B28-BF2B-81D2F0B788FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F907A9CB-FC08-4B28-BF2B-81D2F0B788FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F907A9CB-FC08-4B28-BF2B-81D2F0B788FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FDA46F5F-28D1-40C1-9A54-36702AB9746E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDA46F5F-28D1-40C1-9A54-36702AB9746E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDA46F5F-28D1-40C1-9A54-36702AB9746E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDA46F5F-28D1-40C1-9A54-36702AB9746E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2A3C51B4-955D-4EFF-ABFA-69370889D81D}
+	EndGlobalSection
+EndGlobal
